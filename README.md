@@ -24,6 +24,16 @@ Nos interesa trabajar en los siguientes Objetivos de Desarrollo Sostenible (ODS)
 
 # Clasificación Textural de Suelos y Evaluación de Aptitud de Cultivo Basada en Humedad, Temperatura y Conductividad Eléctrica
 
+<div align="center">
+
+| Curso | Ciclo | Equipo | Ejes de Impacto |
+| :---: | :---: | :---: | :---: |
+| **Fundamentos de Diseño** | **2026-2** | **Equipo 07** | **Social • Tecnológico • Ambiental** |
+
+</div>
+
+---
+
 ## 1. Problemática: Limitaciones en la Clasificación Textural y la Evaluación de Aptitud de Suelos Agrícolas en el Perú
 
 <div align="justify">
@@ -50,7 +60,7 @@ Sin embargo, en un país con más de **2.2 millones de unidades agropecuarias** 
 * **Alcance:** Parcelas agrícolas de pequeños y medianos productores del Perú; estimación de la textura del suelo a partir de **humedad, temperatura, pH y CE** para emitir un diagnóstico preliminar de aptitud hacia un cultivo objetivo.
 * **Fuera de alcance:** Medición de nutrientes (nitrógeno, carbono, sulfatos) y reemplazo del análisis químico de laboratorio, ya que se busca ofrecer una primera orientación y no un análisis completo.
 
-> En este sentido, la escasez y el deterioro del recurso (9), la demora y la especialización que exigen los análisis convencionales (1, 2, 3) y la influencia documentada de la textura, el pH y la CE sobre el desarrollo de los cultivos (4, 5) justifican contar con una herramienta de campo rápida y accesible. Así, el problema puede resumirse en la falta de herramientas accesibles y rápidas que permitan clasificar la textura del suelo en campo y relacionarla con el pH y la CE para determinar su aptitud para un cultivo específico.
+> **Síntesis del problema:** La escasez y el deterioro del recurso (9), la demora y la especialización que exigen los análisis convencionales (1, 2, 3) y la influencia documentada de la textura, el pH y la CE sobre el desarrollo de los cultivos (4, 5) justifican contar con una herramienta de campo rápida y accesible. En definitiva, existe una falta de herramientas accesibles y rápidas que permitan clasificar la textura del suelo en campo y relacionarla con el pH y la CE para determinar su aptitud para un cultivo específico.
 
 </div>
 
