@@ -65,9 +65,9 @@ El prototipo aborda la degradación de tierras, la selección adecuada de cultiv
 ### 🎯 ODS Principal
 
 - **ODS 15: Vida de Ecosistemas Terrestres**
-  - **Meta 15.3:** Luchar contra la desertificación, rehabilitar las tierras y los suelos degradados, incluidas las tierras afectadas por la desertificación, la sequía y las inundaciones, y procurar lograr un mundo con efecto neutro en la degradación de las tierras.
-  - **Indicador 15.3.1:** Proporción de tierras degradadas sobre la superficie total (monitoreada en el proyecto mediante el registro *in situ* de salinidad por Conductividad Eléctrica, acidez por pH, humedad y clase textural en parcelas de prueba).
-  - **Fundamentación:** Dado que más de 8 millones de hectáreas sufren erosión severa y el 40% de los valles costeros peruanos se ven afectados por salinización (9), el aporte central del prototipo es servir como un instrumento accesible para evaluar el estado físico y químico del suelo en campo, proporcionando bases técnicas para prevenir la pérdida de fertilidad y la degradación de los agroecosistemas (4, 6, 7).
+  - **Meta 15.3 (Degradación de tierras):** Contribuir a la prevención de la degradación de los suelos agrícolas mediante una herramienta de evaluación *in situ* de textura, pH, humedad y salinidad (CE).
+  - **Indicador 15.3.1:** Registro y caracterización de indicadores de salinidad (Conductividad Eléctrica), acidez (pH) y clase textural en parcelas de prueba para identificar condiciones de deterioro del suelo.
+  - **Fundamentación:** Dado que más de 8 millones de hectáreas en el Perú sufren erosión severa y el 40% de los valles costeros se ven afectados por salinización (9), el aporte central del prototipo es servir como un instrumento accesible para diagnosticar el estado físico y químico del suelo en campo, brindando bases técnicas para evitar el uso inadecuado de la tierra y frenar la pérdida de fertilidad de los agroecosistemas (4, 6, 7).
 
 ### 🔗 ODS Secundarios
 
