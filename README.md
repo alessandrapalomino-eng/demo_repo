@@ -8,8 +8,8 @@
 **Universidad Peruana Cayetano Heredia (UPCH)**
 
 [![ODS 15](https://img.shields.io/badge/ODS_15-Vida_de_Ecosistemas_Terrestres-56C02B?style=for-the-badge)](https://sdgs.un.org/goals/goal15)
-[![ODS 12](https://img.shields.io/badge/ODS_12-Producción_y_Consumo_Responsables-BF8B2E?style=for-the-badge)](https://sdgs.un.org/goals/goal12)
 [![ODS 2](https://img.shields.io/badge/ODS_2-Hambre_Cero-DDA63A?style=for-the-badge)](https://sdgs.un.org/goals/goal2)
+[![ODS 9](https://img.shields.io/badge/ODS_9-Industria,_Innovación_e_Infraestructura-FD6925?style=for-the-badge)](https://sdgs.un.org/goals/goal9)
 
 </div>
 
@@ -58,28 +58,28 @@ Sin embargo, en un país con más de **2.2 millones de unidades agropecuarias** 
 
 <div align="justify">
 
-El prototipo aborda la degradación de tierras como eje central, alineándose con la **Agenda 2030** mediante metas e indicadores específicos ajustados al alcance de validación técnica del proyecto:
+El prototipo aborda la degradación de tierras, la selección adecuada de cultivos y la adopción de soluciones tecnológicas accesibles como ejes centrales, alineándose con la **Agenda 2030** mediante metas e indicadores específicos ajustados al alcance de validación técnica del proyecto:
 
 </div>
 
 ### 🎯 ODS Principal
 
 - **ODS 15: Vida de Ecosistemas Terrestres**
-  - **Meta 15.3:** Proporcionar una herramienta de monitoreo temprano *in situ* para la detección de indicadores de salinización, erosión y degradación física del suelo.
-  - **Indicador 15.3.1:** Registro y seguimiento continuo de parámetros de salinidad (Conductividad Eléctrica) y acidez (pH) en parcelas de prueba.
-  - **Fundamentación:** Dado que más de 8 millones de hectáreas sufren erosión severa y el 40% de los valles costeros peruanos se ven afectados por salinización (9), el aporte central del prototipo es servir como un instrumento accesible para el monitoreo frecuente de la salud del suelo, proporcionando bases técnicas para prevenir la pérdida de fertilidad y la degradación de los agroecosistemas (4, 6, 7).
+  - **Meta 15.3:** Luchar contra la desertificación, rehabilitar las tierras y los suelos degradados, incluidas las tierras afectadas por la desertificación, la sequía y las inundaciones, y procurar lograr un mundo con efecto neutro en la degradación de las tierras.
+  - **Indicador 15.3.1:** Proporción de tierras degradadas sobre la superficie total (monitoreada en el proyecto mediante el registro *in situ* de salinidad por Conductividad Eléctrica, acidez por pH, humedad y clase textural en parcelas de prueba).
+  - **Fundamentación:** Dado que más de 8 millones de hectáreas sufren erosión severa y el 40% de los valles costeros peruanos se ven afectados por salinización (9), el aporte central del prototipo es servir como un instrumento accesible para evaluar el estado físico y químico del suelo en campo, proporcionando bases técnicas para prevenir la pérdida de fertilidad y la degradación de los agroecosistemas (4, 6, 7).
 
 ### 🔗 ODS Secundarios
 
-- **ODS 12: Producción y Consumo Responsables**
-  - **Meta 12.4:** Promover el uso racional de insumos agrícolas y agua mediante el conocimiento de la retención hídrica y química del suelo.
-  - **Indicador 12.4.2:** Reducción en la sobreaplicación de fertilizantes sintéticos a través del diagnóstico previo de la muestra.
-  - **Fundamentación:** Como soporte a la conservación del suelo, el prototipo permite orientar la fertilización y el riego según las necesidades reales del cultivo y la textura estimada (1, 7), previniendo la contaminación de acuíferos subterráneos por lixiviación de nitratos y optimizando el recurso hídrico (1, 5).
-
 - **ODS 2: Hambre Cero**
-  - **Meta 2.3:** Contribuir al fortalecimiento de la productividad de pequeños productores agrícolas mediante herramientas de diagnóstico de bajo costo.
-  - **Indicador 2.3.1:** Optimización del rendimiento agrícola por unidad de superficie cultivada.
-  - **Fundamentación:** Al conocer el estado del suelo y su clasificación textural (4), el agricultor toma decisiones informadas para seleccionar el cultivo más apto en parcelas reducidas, mejorando la productividad de tierras agrícolas escasas (1, 4, 9).
+  - **Meta 2.4:** Asegurar la sostenibilidad de los sistemas de producción de alimentos y aplicar prácticas agrícolas resilientes que aumenten la productividad y la producción, contribuyan al mantenimiento de los ecosistemas y mejoren progresivamente la calidad de la tierra y del suelo.
+  - **Indicador 2.4.1:** Proporción de la superficie agrícola en que se practica una agricultura productiva y sostenible (respaldada mediante la evaluación previa de aptitud del suelo según su clase textural, pH, temperatura y CE).
+  - **Fundamentación:** Al conocer la clasificación textural del suelo y sus parámetros de pH y salinidad (4, 5), el pequeño y mediano productor puede seleccionar el cultivo más compatible con las condiciones reales de su parcela, evitando pérdidas por incompatibilidad agronómica y aprovechando de manera sostenible las tierras agrícolas escasas (1, 4, 9).
+
+- **ODS 9: Industria, Innovación e Infraestructura**
+  - **Meta 9.5:** Aumentar la investigación científica y mejorar la capacidad tecnológica de los sectores industriales de todos los países, en particular los países en desarrollo, fomentando la innovación.
+  - **Indicador 9.5.1:** Gastos en investigación y desarrollo en proporción al PIB y número de investigadores (enmarcado aquí en el desarrollo y validación de un prototipo de sistema embebido aplicado al diagnóstico agrícola).
+  - **Fundamentación:** Frente a las limitaciones de los análisis de laboratorio tradicionales —lentos, costosos y dependientes de personal especializado (1, 2, 3)—, el proyecto propone una solución tecnológica basada en sensores y clasificación de textura que acerca el diagnóstico técnico a contextos con recursos limitados (4, 8).
 
 ---
 
@@ -101,10 +101,10 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 
 | Pilar de Impacto | Descripción del Beneficio |
 | :--- | :--- |
-| 💰 **Ahorro y Eficiencia** | Reduce costos frente a análisis tradicionales de laboratorio y evita gastos innecesarios en fertilizantes al ajustar las dosis según el diagnóstico real del suelo (1, 7). |
-| ⚡ **Decisiones In Situ** | Proporciona orientación inmediata sobre qué cultivos sembrar según el tipo de suelo, previniendo pérdidas de cosecha por incompatibilidad (4, 5). |
-| 🌍 **Protección Suelo–Agua** | Optimiza la programación del riego según la capacidad de retención hídrica y facilita el monitoreo temprano de salinización para frenar la degradación (6, 7, 9). |
-| 🤝 **Democratización Tecnológica** | Acerca herramientas de agricultura de precisión a pequeños y medianos productores rurales con recursos limitados (1, 4). |
+| 💰 **Ahorro y Eficiencia** | Reduce costos frente a análisis tradicionales de laboratorio y evita pérdidas económicas derivadas de establecer cultivos incompatibles con el suelo (1, 7). |
+| ⚡ **Decisiones In Situ** | Proporciona orientación inmediata sobre qué cultivos sembrar según la textura, pH y CE de la parcela (4, 5). |
+| 🌍 **Conservación del Suelo** | Facilita la identificación temprana de suelos salinos o con baja aptitud agrícola, apoyando la prevención de la degradación de tierras (6, 7, 9). |
+| 🤝 **Democratización Tecnológica** | Acerca herramientas de diagnóstico agrícola a pequeños y medianos productores rurales con recursos limitados (1, 4). |
 
 ---
 
