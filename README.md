@@ -87,11 +87,11 @@ El prototipo aborda la degradación de tierras, la selección adecuada de cultiv
 
 <div align="justify">
 
-El proyecto consiste en un **sistema embebido portátil** para la clasificación textural de suelos y evaluación de aptitud de cultivo sin recurrir a análisis de laboratorio tradicionales o costosos (2, 3).
+El proyecto consiste en un **sistema embebido portátil** para la clasificación textural de suelos y recomendación de cultivos aptos sin recurrir a análisis de laboratorio tradicionales o costosos (2, 3), complementado con datos geoespaciales de **OpenLandMap** consultados mediante API.
 
-1. **Adquisición de datos en tiempo real:** El dispositivo mide simultáneamente **humedad, temperatura, pH y conductividad eléctrica (CE)** de la muestra de suelo.
-2. **Clasificación textural por software:** A partir de las lecturas obtenidas, el sistema infiere el comportamiento de retención hídrica del suelo y la clasifica dentro de las **12 categorías del Triángulo Textural de Suelos del USDA** (ej. *franco, arcillo-arenoso o arcillo-limoso*) (2, 3, 8).
-3. **Diagnóstico de aptitud:** Finalmente, cruza la textura estimada con los valores de pH, CE y los requerimientos agronómicos del cultivo objetivo elegido por el usuario, emitiendo una recomendación preliminar de aptitud agrícola (4).
+1. **Adquisición de datos en tiempo real:** El dispositivo mide *in situ* **humedad, temperatura, pH y conductividad eléctrica (CE)** de la muestra de suelo, y consulta vía API los datos de referencia geoespacial de **OpenLandMap** para la ubicación de la parcela (2, 3).
+2. **Clasificación textural bajo el criterio USDA:** A partir de las lecturas obtenidas y la información de referencia —que en OpenLandMap se estructura bajo las clases texturales del **sistema USDA** derivadas de las fracciones de arena, limo y arcilla—, el sistema infiere el comportamiento de retención hídrica y ubica la muestra dentro de las **12 categorías del Triángulo Textural del USDA** (ej. *franco, arcillo-arenoso o arcillo-limoso*) (2, 3, 8).
+3. **Recomendación de cultivos aptos:** Finalmente, cruza la textura estimada con los valores medidos de temperatura, pH y CE para identificar y sugerir qué cultivos son aptos para las condiciones reales de ese suelo (4).
 
 </div>
 
